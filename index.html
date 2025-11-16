@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Thompson - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+        </svg>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1 class="hero-name">
+                <span class="first-name">Alex</span>Thompson
+            </h1>
+            <p class="hero-title">Senior UX/UI Designer & Front-End Developer</p>
+            <p class="hero-description">
+                Crafting beautiful, user-centered digital experiences with a focus on accessibility and modern web technologies.
+            </p>
+            <div class="social-icons">
+                <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+                <a href="#" class="social-icon" aria-label="Portfolio">D</a>
+                <a href="#" class="social-icon" aria-label="Email">✉</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-frame">
+                <img src="158.jpg" 
+                     alt="Alex Thompson" 
+                     class="profile-image"
+                     onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22%3E%3Crect fill=%22%2364ffda%22 width=%22400%22 height=%22500%22/%3E%3Ctext fill=%22%23000%22 font-size=%2240%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22%3EAlex Thompson%3C/text%3E%3C/svg%3E'">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+            I'm a passionate designer and developer with a unique blend of creative and technical skills. My journey in tech started over 8 years ago, and I've been fortunate to work on diverse projects ranging from startups to enterprise applications. I believe in creating experiences that are not only visually appealing but also highly functional and accessible to everyone.
+        </p>
+        
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">&lt;&gt;</div>
+                <h3 class="skill-title">Development</h3>
+                <p class="skill-description">Proficient in React, TypeScript, and modern web technologies with 8+ years of experience.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">@</div>
+                <h3 class="skill-title">Design</h3>
+                <p class="skill-description">Expert in UI/UX design, Figma, and creating intuitive user experiences.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3 class="skill-title">Performance</h3>
+                <p class="skill-description">Focused on building fast, accessible, and scalable web applications.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">👥</div>
+                <h3 class="skill-title">Collaboration</h3>
+                <p class="skill-description">Strong team player with experience leading design systems and mentoring developers.</p>
+            </div>
+        </div>
+
+        <div class="cv-footer">
+            <a href="#experience" class="cv-link">Curriculum Vitae</a>
+            <button class="download-btn" onclick="downloadCV()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+                Download CV
+            </button>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience">
+        <div class="section-header">
+            <h2>
+                <span class="section-icon">💼</span>
+                Work Experience
+            </h2>
+            <button class="download-btn" onclick="downloadCV()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+                Download CV
+            </button>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3 class="job-title">Senior UX/UI Designer</h3>
+                <p class="company-name">TechCorp Inc.</p>
+                <p class="job-description">Leading design systems and cross-functional teams to deliver user-centered solutions for enterprise applications.</p>
+                <p class="job-date">2021 - Present</p>
+            </div>
+            <div class="timeline-item">
+                <h3 class="job-title">Front-End Developer</h3>
+                <p class="company-name">Digital Solutions Ltd.</p>
+                <p class="job-description">Developed responsive web applications using React and TypeScript, focusing on performance and accessibility.</p>
+                <p class="job-date">2018 - 2021</p>
+            </div>
+            <div class="timeline-item">
+                <h3 class="job-title">UI Designer</h3>
+                <p class="company-name">Creative Studio</p>
+                <p class="job-description">Designed intuitive interfaces for mobile and web applications, collaborated with developers to ensure pixel-perfect implementation.</p>
+                <p class="job-date">2016 - 2018</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="section-title">
+            <span class="section-icon" style="display: inline-flex; margin-right: 15px;">🎓</span>
+            Education
+        </h2>
+
+        <div class="education-grid">
+            <div class="education-item">
+                <h3 class="degree-title">Master of Computer Science</h3>
+                <p class="institution-name">University of Technology</p>
+                <p class="degree-description">Specialized in Human-Computer Interaction and User Experience Design.</p>
+                <p class="degree-date">2014 - 2016</p>
+            </div>
+            <div class="education-item">
+                <h3 class="degree-title">Bachelor of Design</h3>
+                <p class="institution-name">Design Academy</p>
+                <p class="degree-description">Focused on Visual Communication and Interactive Media Design.</p>
+                <p class="degree-date">2010 - 2014</p>
+            </div>
+        </div>
+
+        <div class="certifications-section">
+            <h2 class="section-title" style="margin-top: 60px;">
+                <span class="section-icon" style="display: inline-flex; margin-right: 15px;">📜</span>
+                Certifications
+            </h2>
+            <div class="cert-grid">
+                <div class="cert-item">
+                    <p>Google UX Design Professional Certificate</p>
+                </div>
+                <div class="cert-item">
+                    <p>AWS Certified Cloud Practitioner</p>
+                </div>
+                <div class="cert-item">
+                    <p>Certified Scrum Master (CSM)</p>
+                </div>
+                <div class="cert-item">
+                    <p>Accessibility Specialist Certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
